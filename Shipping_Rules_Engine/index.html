@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shipping Rules Engine</title>
+    <link rel="stylesheet" href="css/index.css"
+</head>
+<body>
+    <form>
+    <h1>Shipping Rules</h1>
+
+    <label>Weight (kg)</label>
+    <input id="weight" type="number" placeholder="kg">
+
+    <label>International?</label>
+    <select id="isInternational">
+        <option value="true">True</option>
+        <option value="false">False</option>
+    </select>
+
+    <label>Urgent?</label>
+    <select id="isUrgent">
+        <option value="true">True</option>
+        <option value="false">False</option>
+    </select>
+
+    <button type="button" onclick="calculateShipping()">Calculate</button>
+
+    <p id="result"></p>
+</form>
+<script src="js/logic.js"></script>
+</body>
+</html>
